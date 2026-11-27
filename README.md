@@ -30,6 +30,7 @@ J3: SSD1306 0.96" I2C OLED module (bought separately, see "Parts bought separate
 | Layout | [front](boards/bench-psu/hardware/bench-psu-layout-front.svg), [back](boards/bench-psu/hardware/bench-psu-layout-back.svg), [PDF](boards/bench-psu/hardware/bench-psu-layout.pdf) |
 | KiCad project (open the `.kicad_pro`) | [kicad/](boards/bench-psu/hardware/kicad/) |
 | BOM (JLCPCB format, LCSC + MPN) | [bench-psu-bom.csv](boards/bench-psu/hardware/bench-psu-bom.csv) |
+| Assembly guide (hand soldering: order, polarity marks, bottom side seen from below) | [PDF](boards/bench-psu/hardware/bench-psu-assembly.pdf), [interactive HTML](boards/bench-psu/hardware/bench-psu-assembly.html) (download and open locally) |
 
 Fab files (Gerbers + drill, BOM, CPL, bring-up sheet, firmware pin header) are generated, not committed:
 `hatch run pcb fab bench-psu` writes them to `out/bench-psu/fab/` (it refuses unless `check --strict` passes).
