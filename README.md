@@ -27,6 +27,7 @@ J3: SSD1306 0.96" I2C OLED module (bought separately, see "Parts bought separate
 | Schematic | [bench-psu-schematic.pdf](boards/bench-psu/hardware/bench-psu-schematic.pdf) |
 | Top view (3D) | [bench-psu-top.png](boards/bench-psu/hardware/bench-psu-top.png) |
 | Bottom view (3D) | [bench-psu-bottom.png](boards/bench-psu/hardware/bench-psu-bottom.png) |
+| 3D-printed enclosure (STL, STEP, parametric build123d model, assembly) | [enclosure/](boards/bench-psu/enclosure/README.md) |
 | Layout | [front](boards/bench-psu/hardware/bench-psu-layout-front.svg), [back](boards/bench-psu/hardware/bench-psu-layout-back.svg), [PDF](boards/bench-psu/hardware/bench-psu-layout.pdf) |
 | KiCad project (open the `.kicad_pro`) | [kicad/](boards/bench-psu/hardware/kicad/) |
 | BOM (JLCPCB format, LCSC + MPN) | [bench-psu-bom.csv](boards/bench-psu/hardware/bench-psu-bom.csv) |
